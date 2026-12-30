@@ -1,0 +1,12 @@
+{
+  "module": "L0__mlp_down_proj",
+  "base": "s16_wiki",
+  "variant": "none",
+  "metrics": {
+    "sel": 0.0052498518489301205,
+    "rep_wiki": 0.0034355835523456335,
+    "rep_agent": 0.0074026151560246944
+  },
+  "best_sweep": -1,
+  "sec": 38.70956468582153
+}

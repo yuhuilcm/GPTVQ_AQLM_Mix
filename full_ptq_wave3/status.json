@@ -1,0 +1,53 @@
+{
+  "W3A_cInvD2_gs10s16": {
+    "stage": "done",
+    "gpu_quant": "0",
+    "ppl": 7.261185646057129,
+    "ood": 3.54703950881958,
+    "work_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/full_ptq_wave3/W3A_cInvD2_gs10s16/work",
+    "final_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/eval_models/W3A_cInvD2_gs10s16-v2"
+  },
+  "W3B_cInvD2_gs05s12": {
+    "stage": "done",
+    "gpu_quant": "1",
+    "ppl": 7.259620666503906,
+    "ood": 3.563821315765381,
+    "work_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/full_ptq_wave3/W3B_cInvD2_gs05s12/work",
+    "final_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/eval_models/W3B_cInvD2_gs05s12-v2"
+  },
+  "W3C_stInvD2_gs10s16": {
+    "stage": "done",
+    "gpu_quant": "2",
+    "ppl": 7.234631061553955,
+    "ood": 3.5690455436706543,
+    "work_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/full_ptq_wave3/W3C_stInvD2_gs10s16/work",
+    "final_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/eval_models/W3C_stInvD2_gs10s16-v2"
+  },
+  "W3D_base_gs10s16": {
+    "stage": "done",
+    "gpu_quant": "3",
+    "ppl": 7.229564666748047,
+    "ood": 3.5771875381469727,
+    "work_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/full_ptq_wave3/W3D_base_gs10s16/work",
+    "gpu_used_mib": 5448,
+    "final_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/eval_models/W3D_base_gs10s16-v2"
+  },
+  "W3E_seq_cInvD2_gs10s16": {
+    "stage": "done",
+    "gpu_quant": "4",
+    "ppl": 7.298447132110596,
+    "ood": 3.5430004596710205,
+    "work_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/full_ptq_wave3/W3E_seq_cInvD2_gs10s16/work",
+    "gpu_used_mib": 2514,
+    "final_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/eval_models/W3E_seq_cInvD2_gs10s16-v2"
+  },
+  "W3F_seq_base_gs10s16": {
+    "stage": "done",
+    "gpu_quant": "5",
+    "ppl": 7.221390247344971,
+    "ood": 3.563821315765381,
+    "work_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/full_ptq_wave3/W3F_seq_base_gs10s16/work",
+    "gpu_used_mib": 2514,
+    "final_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/eval_models/W3F_seq_base_gs10s16-v2"
+  }
+}

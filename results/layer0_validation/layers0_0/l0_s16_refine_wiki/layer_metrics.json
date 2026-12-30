@@ -1,0 +1,13 @@
+{
+  "layers": [
+    {
+      "layer_idx": 0,
+      "layer_type": "linear_attention",
+      "quant_seconds": 258.8820903301239,
+      "local_rel_mse_wiki": 0.0002778742928057909,
+      "prop_rel_mse_wiki": 0.0002778742928057909,
+      "local_rel_mse_agent": 0.00046743606799282134,
+      "prop_rel_mse_agent": 0.00046743606799282134
+    }
+  ]
+}

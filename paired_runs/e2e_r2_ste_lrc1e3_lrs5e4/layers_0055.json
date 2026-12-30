@@ -1,0 +1,79 @@
+{
+ "model.language_model.layers.55.self_attn.q_proj": {
+  "in_features": 5120,
+  "out_features": 12288,
+  "rows_per_group": 16,
+  "columns_per_group": 256,
+  "vq_dim": 2,
+  "index_bits": 6,
+  "n_centroids": 64,
+  "index_pack_factor": 1,
+  "scale_blocksize": 64
+ },
+ "model.language_model.layers.55.self_attn.k_proj": {
+  "in_features": 5120,
+  "out_features": 1024,
+  "rows_per_group": 16,
+  "columns_per_group": 256,
+  "vq_dim": 2,
+  "index_bits": 6,
+  "n_centroids": 64,
+  "index_pack_factor": 1,
+  "scale_blocksize": 64
+ },
+ "model.language_model.layers.55.self_attn.v_proj": {
+  "in_features": 5120,
+  "out_features": 1024,
+  "rows_per_group": 16,
+  "columns_per_group": 256,
+  "vq_dim": 2,
+  "index_bits": 6,
+  "n_centroids": 64,
+  "index_pack_factor": 1,
+  "scale_blocksize": 64
+ },
+ "model.language_model.layers.55.self_attn.o_proj": {
+  "in_features": 6144,
+  "out_features": 5120,
+  "rows_per_group": 16,
+  "columns_per_group": 256,
+  "vq_dim": 2,
+  "index_bits": 6,
+  "n_centroids": 64,
+  "index_pack_factor": 1,
+  "scale_blocksize": 64
+ },
+ "model.language_model.layers.55.mlp.gate_proj": {
+  "in_features": 5120,
+  "out_features": 17408,
+  "rows_per_group": 16,
+  "columns_per_group": 256,
+  "vq_dim": 2,
+  "index_bits": 6,
+  "n_centroids": 64,
+  "index_pack_factor": 1,
+  "scale_blocksize": 64
+ },
+ "model.language_model.layers.55.mlp.up_proj": {
+  "in_features": 5120,
+  "out_features": 17408,
+  "rows_per_group": 16,
+  "columns_per_group": 256,
+  "vq_dim": 2,
+  "index_bits": 6,
+  "n_centroids": 64,
+  "index_pack_factor": 1,
+  "scale_blocksize": 64
+ },
+ "model.language_model.layers.55.mlp.down_proj": {
+  "in_features": 17408,
+  "out_features": 5120,
+  "rows_per_group": 16,
+  "columns_per_group": 256,
+  "vq_dim": 2,
+  "index_bits": 6,
+  "n_centroids": 64,
+  "index_pack_factor": 1,
+  "scale_blocksize": 64
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "default": "/data/models/Qwen3.8-27B-GPTVQ-w3-LayerMixPTQ-M09-fastGEMV-20261229-1245-asm12s",
+  "overrides": [
+    {
+      "source": "/data/yuhui/soft/GPTVQ_AQLM_Mix/eval_models/V5A_n256_p03_gs16d10-v2",
+      "layers": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ]
+    }
+  ]
+}

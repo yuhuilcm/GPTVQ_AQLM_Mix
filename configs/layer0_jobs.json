@@ -1,0 +1,106 @@
+[
+  {
+    "tag": "l0_base_s4_wiki",
+    "calib": "wiki",
+    "recipe": {
+      "wbits": 3.0,
+      "vq_dim": 2,
+      "groupsize": 4096,
+      "columns_per_group": 256,
+      "scale_blocksize": 64,
+      "scale_n_bits": 4,
+      "codebook_bitwidth": 8,
+      "kmeans_iters": 100,
+      "include_m_step": true,
+      "hessian_weighted_lookups": true,
+      "name": "base_s4"
+    }
+  },
+  {
+    "tag": "l0_base_s4_agent",
+    "calib": "agent",
+    "recipe": {
+      "wbits": 3.0,
+      "vq_dim": 2,
+      "groupsize": 4096,
+      "columns_per_group": 256,
+      "scale_blocksize": 64,
+      "scale_n_bits": 4,
+      "codebook_bitwidth": 8,
+      "kmeans_iters": 100,
+      "include_m_step": true,
+      "hessian_weighted_lookups": true,
+      "name": "base_s4"
+    }
+  },
+  {
+    "tag": "l0_base_s4_mix",
+    "calib": "mix",
+    "recipe": {
+      "wbits": 3.0,
+      "vq_dim": 2,
+      "groupsize": 4096,
+      "columns_per_group": 256,
+      "scale_blocksize": 64,
+      "scale_n_bits": 4,
+      "codebook_bitwidth": 8,
+      "kmeans_iters": 100,
+      "include_m_step": true,
+      "hessian_weighted_lookups": true,
+      "name": "base_s4"
+    }
+  },
+  {
+    "tag": "l0_s16_mix",
+    "calib": "mix",
+    "recipe": {
+      "wbits": 3.0,
+      "vq_dim": 2,
+      "groupsize": 4096,
+      "columns_per_group": 256,
+      "scale_blocksize": 64,
+      "scale_n_bits": 16,
+      "codebook_bitwidth": 8,
+      "kmeans_iters": 100,
+      "include_m_step": true,
+      "hessian_weighted_lookups": true,
+      "name": "s16"
+    }
+  },
+  {
+    "tag": "l0_s16_refine_mix",
+    "calib": "mix",
+    "recipe": {
+      "wbits": 3.0,
+      "vq_dim": 2,
+      "groupsize": 4096,
+      "columns_per_group": 256,
+      "scale_blocksize": 64,
+      "scale_n_bits": 16,
+      "codebook_bitwidth": 8,
+      "kmeans_iters": 100,
+      "include_m_step": true,
+      "hessian_weighted_lookups": true,
+      "name": "s16_refine",
+      "refine_steps": 32
+    }
+  },
+  {
+    "tag": "l0_s16_refine_wiki",
+    "calib": "wiki",
+    "recipe": {
+      "wbits": 3.0,
+      "vq_dim": 2,
+      "groupsize": 4096,
+      "columns_per_group": 256,
+      "scale_blocksize": 64,
+      "scale_n_bits": 16,
+      "codebook_bitwidth": 8,
+      "kmeans_iters": 100,
+      "include_m_step": true,
+      "hessian_weighted_lookups": true,
+      "name": "s16_refine",
+      "refine_steps": 32
+    }
+  }
+]

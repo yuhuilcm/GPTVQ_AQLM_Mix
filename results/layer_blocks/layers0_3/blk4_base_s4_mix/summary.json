@@ -1,0 +1,69 @@
+{
+  "tag": "blk4_base_s4_mix",
+  "calibration": "mix",
+  "recipe": {
+    "name": "base_s4",
+    "wbits": 3.0,
+    "vq_dim": 2,
+    "groupsize": 4096,
+    "columns_per_group": 256,
+    "scale_blocksize": 64,
+    "scale_n_bits": 4,
+    "scale_norm": "max",
+    "scale_domain": "log",
+    "codebook_bitwidth": 8,
+    "kmeans_iters": 100,
+    "assignment_chunk_size": 8192,
+    "kmeans_init_method": "mahalanobis",
+    "include_m_step": true,
+    "percdamp": 0.01,
+    "blocksize": 128,
+    "hessian_weighted_lookups": true,
+    "refine_steps": 0,
+    "refine_lr_c": 0.004,
+    "refine_lr_s": 0.02,
+    "reassign_rounds": 0,
+    "keep_gptq_weight": false
+  },
+  "layers": [
+    {
+      "layer_idx": 0,
+      "layer_type": "linear_attention",
+      "quant_seconds": 234.48525166511536,
+      "local_rel_mse_wiki": 0.0003338538226671517,
+      "prop_rel_mse_wiki": 0.0003338538226671517,
+      "local_rel_mse_agent": 0.0001699129497865215,
+      "prop_rel_mse_agent": 0.0001699129497865215
+    },
+    {
+      "layer_idx": 1,
+      "layer_type": "linear_attention",
+      "quant_seconds": 234.13292264938354,
+      "local_rel_mse_wiki": 0.00023938303638715297,
+      "prop_rel_mse_wiki": 0.0007385548669844866,
+      "local_rel_mse_agent": 0.00010078804916702211,
+      "prop_rel_mse_agent": 0.0003726614813786
+    },
+    {
+      "layer_idx": 2,
+      "layer_type": "linear_attention",
+      "quant_seconds": 235.765230178833,
+      "local_rel_mse_wiki": 0.0012222829973325133,
+      "prop_rel_mse_wiki": 0.0026495507918298244,
+      "local_rel_mse_agent": 0.0002794882748275995,
+      "prop_rel_mse_agent": 0.0009156024898402393
+    },
+    {
+      "layer_idx": 3,
+      "layer_type": "full_attention",
+      "quant_seconds": 213.06688022613525,
+      "local_rel_mse_wiki": 0.0004493908490985632,
+      "prop_rel_mse_wiki": 0.0024989857338368893,
+      "local_rel_mse_agent": 0.00012014843377983198,
+      "prop_rel_mse_agent": 0.0009202056098729372
+    }
+  ],
+  "final_block_rel_mse_wiki": 0.0024989857338368893,
+  "final_block_rel_mse_agent": 0.0009202056098729372,
+  "wall_seconds": 955.377245426178
+}

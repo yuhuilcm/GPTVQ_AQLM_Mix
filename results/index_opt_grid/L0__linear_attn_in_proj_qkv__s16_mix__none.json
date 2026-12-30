@@ -1,0 +1,12 @@
+{
+  "module": "L0__linear_attn_in_proj_qkv",
+  "base": "s16_mix",
+  "variant": "none",
+  "metrics": {
+    "sel": 0.0007094322936609387,
+    "rep_wiki": 0.0010194414062425494,
+    "rep_agent": 0.0004782688629347831
+  },
+  "best_sweep": -1,
+  "sec": 21.1410014629364
+}

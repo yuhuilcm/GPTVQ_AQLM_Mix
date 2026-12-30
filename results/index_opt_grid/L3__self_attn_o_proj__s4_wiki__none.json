@@ -1,0 +1,12 @@
+{
+  "module": "L3__self_attn_o_proj",
+  "base": "s4_wiki",
+  "variant": "none",
+  "metrics": {
+    "sel": 0.0005404948606155813,
+    "rep_wiki": 0.0003511704271659255,
+    "rep_agent": 0.0007648963364772499
+  },
+  "best_sweep": -1,
+  "sec": 12.493022680282593
+}

@@ -1,0 +1,42 @@
+{
+  "tag": "l0_base_s4_agent",
+  "calibration": "agent",
+  "recipe": {
+    "name": "base_s4",
+    "wbits": 3.0,
+    "vq_dim": 2,
+    "groupsize": 4096,
+    "columns_per_group": 256,
+    "scale_blocksize": 64,
+    "scale_n_bits": 4,
+    "scale_norm": "max",
+    "scale_domain": "log",
+    "codebook_bitwidth": 8,
+    "kmeans_iters": 100,
+    "assignment_chunk_size": 8192,
+    "kmeans_init_method": "mahalanobis",
+    "include_m_step": true,
+    "percdamp": 0.01,
+    "blocksize": 128,
+    "hessian_weighted_lookups": true,
+    "refine_steps": 0,
+    "refine_lr_c": 0.004,
+    "refine_lr_s": 0.02,
+    "reassign_rounds": 0,
+    "keep_gptq_weight": false
+  },
+  "layers": [
+    {
+      "layer_idx": 0,
+      "layer_type": "linear_attention",
+      "quant_seconds": 238.04030919075012,
+      "local_rel_mse_wiki": 0.0005188673967495561,
+      "prop_rel_mse_wiki": 0.0005188673967495561,
+      "local_rel_mse_agent": 0.00015025114407762885,
+      "prop_rel_mse_agent": 0.00015025114407762885
+    }
+  ],
+  "final_block_rel_mse_wiki": 0.0005188673967495561,
+  "final_block_rel_mse_agent": 0.00015025114407762885,
+  "wall_seconds": 246.00629138946533
+}

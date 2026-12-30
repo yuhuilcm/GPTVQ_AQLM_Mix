@@ -1,0 +1,51 @@
+{
+  "module": "L3__self_attn_o_proj",
+  "shape": [
+    5120,
+    6144
+  ],
+  "calibration": "mix",
+  "recipe": {
+    "name": "sb32_s16_refine",
+    "wbits": 3.0,
+    "vq_dim": 2,
+    "groupsize": 4096,
+    "columns_per_group": 256,
+    "scale_blocksize": 32,
+    "scale_n_bits": 16,
+    "scale_norm": "max",
+    "scale_domain": "log",
+    "codebook_bitwidth": 8,
+    "kmeans_iters": 100,
+    "assignment_chunk_size": 8192,
+    "kmeans_init_method": "mahalanobis",
+    "include_m_step": true,
+    "percdamp": 0.01,
+    "blocksize": 128,
+    "hessian_weighted_lookups": true,
+    "refine_steps": 32,
+    "refine_lr_c": 0.004,
+    "refine_lr_s": 0.02,
+    "reassign_rounds": 0,
+    "keep_gptq_weight": false
+  },
+  "metrics": {
+    "train_rel_mse": 0.00021210938575677574,
+    "sel_rel_mse": 0.0002652845287229866,
+    "report_rel_mse_wiki": 0.0003379576373845339,
+    "report_rel_mse_agent": 0.00022372888633981347,
+    "weight_rel_l2_sq": 0.04639049246907234,
+    "report_mean_rel_mse_wiki_agent": 0.0002808432618621737
+  },
+  "quant_info": {
+    "gptq_seconds": 17.092469930648804,
+    "best_step": 24,
+    "best_train_rel_mse": 0.00021210938575677574,
+    "best_sel_rel_mse": 0.0002652845287229866,
+    "refine_seconds": 2.135552167892456,
+    "total_quant_seconds": 19.497069358825684
+  },
+  "effective_linear_disk_bits_per_weight": 6.7578125,
+  "format_preserving": false,
+  "wall_seconds": 19.966398239135742
+}

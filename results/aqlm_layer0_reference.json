@@ -1,0 +1,32 @@
+{
+  "aqlm3_scale4_beam1_agentcal": {
+    "local_rel_mse_wiki": 0.0008114518714137375,
+    "local_rel_mse_agent": 0.0001705125905573368,
+    "seconds": 8.083181858062744,
+    "checkpoint": "/data/yuhui/soft/AQLM/experiments/qwen3_8_3bit_scale4/quant_output/0.pth"
+  },
+  "aqlm3_scale4_beam4_agentcal": {
+    "local_rel_mse_wiki": 0.0008325739181600511,
+    "local_rel_mse_agent": 0.00018946875934489071,
+    "seconds": 7.1188976764678955,
+    "checkpoint": "/data/yuhui/soft/AQLM/experiments/qwen3_8_3bit_scale4/param_ab/beam4/quant_output/0.pth"
+  },
+  "aqlm3_scale4_beam4_wikicalib": {
+    "local_rel_mse_wiki": 0.0002799730864353478,
+    "local_rel_mse_agent": 0.0007553219911642373,
+    "seconds": 6.845091342926025,
+    "checkpoint": "/data/yuhui/soft/AQLM/experiments/qwen3_8_3bit_wikicalib/quant_output/0.pth"
+  },
+  "aqlm2_scale4_beam4_agentcal": {
+    "local_rel_mse_wiki": 0.0028949740808457136,
+    "local_rel_mse_agent": 0.0006070850067771971,
+    "seconds": 6.443633556365967,
+    "checkpoint": "/data/yuhui/soft/AQLM/experiments/qwen3_8_2bit_scale4/quant_output/0.pth"
+  },
+  "aqlm2_scale4_beam4_wikicalib": {
+    "local_rel_mse_wiki": 0.0009548979578539729,
+    "local_rel_mse_agent": 0.0032394174486398697,
+    "seconds": 6.023037910461426,
+    "checkpoint": "/data/yuhui/soft/AQLM_LYH/experiments/qwen3_8_2bit_scale4_wikicalib/quant_output/0.pth"
+  }
+}

@@ -1,0 +1,26 @@
+{
+ "default": "/data/yuhui/soft/GPTVQ_AQLM_Mix/eval_models/W4A-v2",
+ "overrides": [
+  {
+   "layers": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+   ],
+   "source": "/data/yuhui/soft/GPTVQ_AQLM_Mix/eval_models/C3_s16_idx8d05-v2"
+  }
+ ]
+}

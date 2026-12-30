@@ -1,0 +1,25 @@
+{
+  "module": "L0__linear_attn_in_proj_qkv",
+  "label": "reidx_invd2_d01",
+  "base": "s16_wiki",
+  "config": {
+    "kind": "reindex",
+    "kw": {
+      "percdamp": 0.01,
+      "metric_mode": "inv_d2"
+    }
+  },
+  "base_metrics": {
+    "tr": 0.0007901316275820136,
+    "sel": 0.0013787754578515887,
+    "rw": 0.0008969706832431257,
+    "ra": 0.0018285760888829827
+  },
+  "metrics": {
+    "tr": 0.000852493045385927,
+    "sel": 0.0013980376534163952,
+    "rw": 0.0009585691732354462,
+    "ra": 0.0018108701333403587
+  },
+  "history_metrics": null
+}

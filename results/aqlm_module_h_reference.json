@@ -1,0 +1,52 @@
+{
+  "aqlm3_scale4_beam1_agentcal": {
+    "L0__linear_attn_in_proj_qkv": {
+      "report_rel_mse_wiki": 0.002737408736720681,
+      "report_rel_mse_agent": 0.0005729618133045733
+    },
+    "L0__mlp_down_proj": {
+      "report_rel_mse_wiki": 0.011836976744234562,
+      "report_rel_mse_agent": 0.0016939109191298485
+    }
+  },
+  "aqlm3_scale4_beam4_agentcal": {
+    "L0__linear_attn_in_proj_qkv": {
+      "report_rel_mse_wiki": 0.0026238770224153996,
+      "report_rel_mse_agent": 0.0005428750300779939
+    },
+    "L0__mlp_down_proj": {
+      "report_rel_mse_wiki": 0.011503702960908413,
+      "report_rel_mse_agent": 0.0016716315876692533
+    }
+  },
+  "aqlm3_scale4_beam4_wikicalib": {
+    "L0__linear_attn_in_proj_qkv": {
+      "report_rel_mse_wiki": 0.0009778133826330304,
+      "report_rel_mse_agent": 0.0018732871394604445
+    },
+    "L0__mlp_down_proj": {
+      "report_rel_mse_wiki": 0.0028910385444760323,
+      "report_rel_mse_agent": 0.008037987165153027
+    }
+  },
+  "aqlm2_scale4_beam4_agentcal": {
+    "L0__linear_attn_in_proj_qkv": {
+      "report_rel_mse_wiki": 0.008526895195245743,
+      "report_rel_mse_agent": 0.001798358280211687
+    },
+    "L0__mlp_down_proj": {
+      "report_rel_mse_wiki": 0.03739536926150322,
+      "report_rel_mse_agent": 0.005952572450041771
+    }
+  },
+  "aqlm2_scale4_beam4_wikicalib": {
+    "L0__linear_attn_in_proj_qkv": {
+      "report_rel_mse_wiki": 0.003227733541280031,
+      "report_rel_mse_agent": 0.007165557239204645
+    },
+    "L0__mlp_down_proj": {
+      "report_rel_mse_wiki": 0.010164722800254822,
+      "report_rel_mse_agent": 0.026023762300610542
+    }
+  }
+}

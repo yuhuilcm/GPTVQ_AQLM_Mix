@@ -1,0 +1,5 @@
+{
+  "model_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/eval_models/HYB5_R1-v2",
+  "wiki_ppl": 7.1597900390625,
+  "ood_ppl": 3.541271209716797
+}

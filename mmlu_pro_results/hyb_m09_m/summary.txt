@@ -1,0 +1,15 @@
+总分=0.7321 ±0.0114 (from /data/yuhui/soft/GPTVQ_AQLM_Mix/mmlu_pro_results/hyb_m09_m/qwen38-hybm09/results_2026-12-29T04-37-14.200628.json)
+  biology              0.8800
+  business             0.7300
+  chemistry            0.7900
+  computer_science     0.7600
+  economics            0.9000
+  engineering          0.5200
+  health               0.6400
+  history              0.6800
+  law                  0.5400
+  math                 0.8900
+  other                0.5900
+  philosophy           0.7300
+  physics              0.8400
+  psychology           0.7600

@@ -1,0 +1,90 @@
+{
+ "model.language_model.layers.12.linear_attn.out_proj": {
+  "in_features": 6144,
+  "out_features": 5120,
+  "rows_per_group": 16,
+  "columns_per_group": 256,
+  "vq_dim": 2,
+  "index_bits": 6,
+  "n_centroids": 64,
+  "index_pack_factor": 1,
+  "scale_blocksize": 64
+ },
+ "model.language_model.layers.12.linear_attn.in_proj_qkv": {
+  "in_features": 5120,
+  "out_features": 10240,
+  "rows_per_group": 16,
+  "columns_per_group": 256,
+  "vq_dim": 2,
+  "index_bits": 6,
+  "n_centroids": 64,
+  "index_pack_factor": 1,
+  "scale_blocksize": 64
+ },
+ "model.language_model.layers.12.linear_attn.in_proj_z": {
+  "in_features": 5120,
+  "out_features": 6144,
+  "rows_per_group": 16,
+  "columns_per_group": 256,
+  "vq_dim": 2,
+  "index_bits": 6,
+  "n_centroids": 64,
+  "index_pack_factor": 1,
+  "scale_blocksize": 64
+ },
+ "model.language_model.layers.12.linear_attn.in_proj_b": {
+  "in_features": 5120,
+  "out_features": 48,
+  "rows_per_group": 16,
+  "columns_per_group": 256,
+  "vq_dim": 2,
+  "index_bits": 6,
+  "n_centroids": 64,
+  "index_pack_factor": 1,
+  "scale_blocksize": 64
+ },
+ "model.language_model.layers.12.linear_attn.in_proj_a": {
+  "in_features": 5120,
+  "out_features": 48,
+  "rows_per_group": 16,
+  "columns_per_group": 256,
+  "vq_dim": 2,
+  "index_bits": 6,
+  "n_centroids": 64,
+  "index_pack_factor": 1,
+  "scale_blocksize": 64
+ },
+ "model.language_model.layers.12.mlp.gate_proj": {
+  "in_features": 5120,
+  "out_features": 17408,
+  "rows_per_group": 16,
+  "columns_per_group": 256,
+  "vq_dim": 2,
+  "index_bits": 6,
+  "n_centroids": 64,
+  "index_pack_factor": 1,
+  "scale_blocksize": 64
+ },
+ "model.language_model.layers.12.mlp.up_proj": {
+  "in_features": 5120,
+  "out_features": 17408,
+  "rows_per_group": 16,
+  "columns_per_group": 256,
+  "vq_dim": 2,
+  "index_bits": 6,
+  "n_centroids": 64,
+  "index_pack_factor": 1,
+  "scale_blocksize": 64
+ },
+ "model.language_model.layers.12.mlp.down_proj": {
+  "in_features": 17408,
+  "out_features": 5120,
+  "rows_per_group": 16,
+  "columns_per_group": 256,
+  "vq_dim": 2,
+  "index_bits": 6,
+  "n_centroids": 64,
+  "index_pack_factor": 1,
+  "scale_blocksize": 64
+ }
+}

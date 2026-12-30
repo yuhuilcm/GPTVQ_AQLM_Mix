@@ -1,0 +1,8 @@
+{
+  "n_segments": 300,
+  "seqlen": 2048,
+  "total_tokens": 1291471,
+  "real_multi": 800,
+  "synth_multi": 400,
+  "single": 1200
+}

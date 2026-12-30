@@ -1,0 +1,82 @@
+{
+  "config": {
+    "model": "/data/yuhui/soft/GPTVQ_AQLM_Mix/eval_models/Qwen3.8-27B-GPTVQ-w3-B0-s4-bf16emb",
+    "dtype": "bfloat16",
+    "quantization": "gptvq",
+    "load_seconds": 29.931700706481934,
+    "input_lens": [
+      1024,
+      2048
+    ],
+    "concurrencies": [
+      8
+    ],
+    "repeats": 3
+  },
+  "results": [
+    {
+      "input_len": 1024,
+      "concurrency": 8,
+      "wall_s_mean": 6.89336261820669,
+      "output_tok_s": 148.5486919396087,
+      "ttft_ms": 1895.6093589464824,
+      "tpot_ms": 23.518825634144335,
+      "pure_decode_tok_s": 42.51912980502787,
+      "runs": [
+        {
+          "repeat": 0,
+          "wall_s": 6.900640301872045,
+          "output_tok_s": 148.39202671123192,
+          "ttft_ms": 1903.2646417617798,
+          "tpot_ms": 23.50646621633805
+        },
+        {
+          "repeat": 1,
+          "wall_s": 6.88602902693674,
+          "output_tok_s": 148.70689565703557,
+          "ttft_ms": 1891.4065062999725,
+          "tpot_ms": 23.51511217191757
+        },
+        {
+          "repeat": 2,
+          "wall_s": 6.893418525811285,
+          "output_tok_s": 148.5474871670418,
+          "ttft_ms": 1892.1569287776947,
+          "tpot_ms": 23.534898514177385
+        }
+      ]
+    },
+    {
+      "input_len": 2048,
+      "concurrency": 8,
+      "wall_s_mean": 7.968509854283184,
+      "output_tok_s": 128.50583342751165,
+      "ttft_ms": 2988.4130160013833,
+      "tpot_ms": 23.971881817970083,
+      "pure_decode_tok_s": 41.715540214718075,
+      "runs": [
+        {
+          "repeat": 0,
+          "wall_s": 7.972692791838199,
+          "output_tok_s": 128.43841180589433,
+          "ttft_ms": 3003.097325563431,
+          "tpot_ms": 23.872147256501137
+        },
+        {
+          "repeat": 1,
+          "wall_s": 7.953165757935494,
+          "output_tok_s": 128.7537605988251,
+          "ttft_ms": 2959.506720304489,
+          "tpot_ms": 24.152449504508983
+        },
+        {
+          "repeat": 2,
+          "wall_s": 7.979671013075858,
+          "output_tok_s": 128.32609243188423,
+          "ttft_ms": 3002.6350021362305,
+          "tpot_ms": 23.89104869290013
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "default": "/data/models/Qwen3.8-27B-GPTVQ-w3-LayerMixPTQ-M09-fastGEMV-20261229-1245-asm12s",
+  "overrides": [
+    {
+      "source": "/data/yuhui/soft/GPTVQ_AQLM_Mix/eval_models/V5F_n256_p025_bs64_gs16d10-v2",
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "sub": [
+        "linear_attn",
+        "self_attn"
+      ]
+    },
+    {
+      "source": "/data/yuhui/soft/GPTVQ_AQLM_Mix/eval_models/V5A_n256_p03_gs16d10-v2",
+      "layers": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "sub": [
+        "mlp."
+      ]
+    }
+  ]
+}

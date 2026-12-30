@@ -1,0 +1,40 @@
+{
+  "layers": [
+    {
+      "layer_idx": 0,
+      "layer_type": "linear_attention",
+      "quant_seconds": 260.57844614982605,
+      "local_rel_mse_wiki": 0.0003159907355438918,
+      "prop_rel_mse_wiki": 0.0003159907355438918,
+      "local_rel_mse_agent": 0.00015779111708980054,
+      "prop_rel_mse_agent": 0.00015779111708980054
+    },
+    {
+      "layer_idx": 1,
+      "layer_type": "linear_attention",
+      "quant_seconds": 252.08057856559753,
+      "local_rel_mse_wiki": 0.00022849012748338282,
+      "prop_rel_mse_wiki": 0.000647997367195785,
+      "local_rel_mse_agent": 9.428658086108044e-05,
+      "prop_rel_mse_agent": 0.0003134000871796161
+    },
+    {
+      "layer_idx": 2,
+      "layer_type": "linear_attention",
+      "quant_seconds": 255.1696240901947,
+      "local_rel_mse_wiki": 0.0012034988030791283,
+      "prop_rel_mse_wiki": 0.0024775096680969,
+      "local_rel_mse_agent": 0.00027516542468219995,
+      "prop_rel_mse_agent": 0.0007968636928126216
+    },
+    {
+      "layer_idx": 3,
+      "layer_type": "full_attention",
+      "quant_seconds": 239.27320909500122,
+      "local_rel_mse_wiki": 0.0004303820023778826,
+      "prop_rel_mse_wiki": 0.0023039490915834904,
+      "local_rel_mse_agent": 0.00011183314927620813,
+      "prop_rel_mse_agent": 0.0007953394670039415
+    }
+  ]
+}

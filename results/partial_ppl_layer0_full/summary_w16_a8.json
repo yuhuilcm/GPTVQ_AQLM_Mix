@@ -1,0 +1,57 @@
+{
+  "config": {
+    "model_path": "/data/models/Qwen3.8-27B",
+    "job_dirs": "/data/yuhui/soft/GPTVQ_AQLM_Mix/results/layer0_validation/layers0_0/l0_base_s4_wiki,/data/yuhui/soft/GPTVQ_AQLM_Mix/results/layer0_validation/layers0_0/l0_base_s4_mix,/data/yuhui/soft/GPTVQ_AQLM_Mix/results/layer0_validation/layers0_0/l0_s16_refine_mix",
+    "labels": "base_s4_wiki,base_s4_mix,s16_refine_mix",
+    "start_layer": 0,
+    "num_layers": 1,
+    "windows": 16,
+    "agent_report_seqs": 8,
+    "batch_size": 2,
+    "device": "cuda:0",
+    "out_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/results/partial_ppl_layer0_full",
+    "force": false
+  },
+  "baseline": {
+    "wiki": {
+      "mean_nll": 1.8902926245839875,
+      "ppl": 6.621305954482721,
+      "per_seq_mean_nll": [
+        1.693691561148699,
+        2.0481228588497458,
+        2.191743188214174,
+        1.969207636950129,
+        1.779187730305592,
+        1.3058803243408799,
+        1.169891590366261,
+        1.6971526637447714,
+        2.0143544281408388,
+        1.9909994389059256,
+        1.9222502379983473,
+        2.084035846391537,
+        1.9483529646686653,
+        2.0910783403375177,
+        1.9832353167960162,
+        2.3554978661846984
+      ],
+      "num_tokens": 32752
+    },
+    "agent": {
+      "mean_nll": 2.294500597873198,
+      "ppl": 9.919480965217007,
+      "per_seq_mean_nll": [
+        0.9931203136807485,
+        2.6333702993090116,
+        2.463409341831701,
+        0.971880775343574,
+        2.5716991787953787,
+        2.4520397968972434,
+        2.7796614087379203,
+        3.4908236683900027
+      ],
+      "num_tokens": 16376
+    },
+    "seconds": 562.8172326087952
+  },
+  "variants": {}
+}

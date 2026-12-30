@@ -1,0 +1,12 @@
+{
+  "module": "L3__self_attn_o_proj",
+  "base": "s16_wiki_nomstep",
+  "variant": "none",
+  "metrics": {
+    "sel": 0.0005460680113174021,
+    "rep_wiki": 0.00039148612995631993,
+    "rep_agent": 0.0007434365106746554
+  },
+  "best_sweep": -1,
+  "sec": 8.368191480636597
+}

@@ -1,0 +1,69 @@
+{
+  "tag": "blk4_s16_refine_mix",
+  "calibration": "mix",
+  "recipe": {
+    "name": "s16_refine",
+    "wbits": 3.0,
+    "vq_dim": 2,
+    "groupsize": 4096,
+    "columns_per_group": 256,
+    "scale_blocksize": 64,
+    "scale_n_bits": 16,
+    "scale_norm": "max",
+    "scale_domain": "log",
+    "codebook_bitwidth": 8,
+    "kmeans_iters": 100,
+    "assignment_chunk_size": 8192,
+    "kmeans_init_method": "mahalanobis",
+    "include_m_step": true,
+    "percdamp": 0.01,
+    "blocksize": 128,
+    "hessian_weighted_lookups": true,
+    "refine_steps": 32,
+    "refine_lr_c": 0.004,
+    "refine_lr_s": 0.02,
+    "reassign_rounds": 0,
+    "keep_gptq_weight": false
+  },
+  "layers": [
+    {
+      "layer_idx": 0,
+      "layer_type": "linear_attention",
+      "quant_seconds": 260.57844614982605,
+      "local_rel_mse_wiki": 0.0003159907355438918,
+      "prop_rel_mse_wiki": 0.0003159907355438918,
+      "local_rel_mse_agent": 0.00015779111708980054,
+      "prop_rel_mse_agent": 0.00015779111708980054
+    },
+    {
+      "layer_idx": 1,
+      "layer_type": "linear_attention",
+      "quant_seconds": 252.08057856559753,
+      "local_rel_mse_wiki": 0.00022849012748338282,
+      "prop_rel_mse_wiki": 0.000647997367195785,
+      "local_rel_mse_agent": 9.428658086108044e-05,
+      "prop_rel_mse_agent": 0.0003134000871796161
+    },
+    {
+      "layer_idx": 2,
+      "layer_type": "linear_attention",
+      "quant_seconds": 255.1696240901947,
+      "local_rel_mse_wiki": 0.0012034988030791283,
+      "prop_rel_mse_wiki": 0.0024775096680969,
+      "local_rel_mse_agent": 0.00027516542468219995,
+      "prop_rel_mse_agent": 0.0007968636928126216
+    },
+    {
+      "layer_idx": 3,
+      "layer_type": "full_attention",
+      "quant_seconds": 239.27320909500122,
+      "local_rel_mse_wiki": 0.0004303820023778826,
+      "prop_rel_mse_wiki": 0.0023039490915834904,
+      "local_rel_mse_agent": 0.00011183314927620813,
+      "prop_rel_mse_agent": 0.0007953394670039415
+    }
+  ],
+  "final_block_rel_mse_wiki": 0.0023039490915834904,
+  "final_block_rel_mse_agent": 0.0007953394670039415,
+  "wall_seconds": 1043.721066236496
+}

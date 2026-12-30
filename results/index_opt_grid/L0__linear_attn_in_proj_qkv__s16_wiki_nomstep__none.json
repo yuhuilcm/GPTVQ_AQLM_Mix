@@ -1,0 +1,12 @@
+{
+  "module": "L0__linear_attn_in_proj_qkv",
+  "base": "s16_wiki_nomstep",
+  "variant": "none",
+  "metrics": {
+    "sel": 0.0014539206167683005,
+    "rep_wiki": 0.0009713443578220904,
+    "rep_agent": 0.001905155018903315
+  },
+  "best_sweep": -1,
+  "sec": 14.461930274963379
+}

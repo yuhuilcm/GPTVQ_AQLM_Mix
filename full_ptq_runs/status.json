@@ -1,0 +1,30 @@
+{
+  "C2_s4_idx4d2": {
+    "stage": "done",
+    "gpu_quant": "0",
+    "ppl": 7.273715496063232,
+    "work_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/full_ptq_runs/C2_s4_idx4d2/work",
+    "final_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/eval_models/C2_s4_idx4d2-v2"
+  },
+  "C1_s16_idx4d2": {
+    "stage": "done",
+    "gpu_quant": "1",
+    "ppl": 7.297660827636719,
+    "work_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/full_ptq_runs/C1_s16_idx4d2/work",
+    "final_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/eval_models/C1_s16_idx4d2-v2"
+  },
+  "C3_s16_idx8d05": {
+    "stage": "done",
+    "gpu_quant": "2",
+    "ppl": 7.195755958557129,
+    "work_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/full_ptq_runs/C3_s16_idx8d05/work",
+    "final_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/eval_models/C3_s16_idx8d05-v2"
+  },
+  "C4_s16_d03_idx4d2": {
+    "stage": "done",
+    "gpu_quant": "3",
+    "ppl": 7.258838653564453,
+    "work_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/full_ptq_runs/C4_s16_d03_idx4d2/work",
+    "final_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/eval_models/C4_s16_d03_idx4d2-v2"
+  }
+}

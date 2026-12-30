@@ -1,0 +1,5 @@
+{
+  "model_dir": "/data/models/Qwen3.8-27B-GPTVQ-w3-LayerMixPTQ-fastGEMV-20261229-0455-asm12s",
+  "wiki_ppl": 7.180264949798584,
+  "ood_ppl": 3.5542633533477783
+}

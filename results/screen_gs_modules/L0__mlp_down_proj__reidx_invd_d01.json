@@ -1,0 +1,25 @@
+{
+  "module": "L0__mlp_down_proj",
+  "label": "reidx_invd_d01",
+  "base": "s16_wiki",
+  "config": {
+    "kind": "reindex",
+    "kw": {
+      "percdamp": 0.01,
+      "metric_mode": "inv_d"
+    }
+  },
+  "base_metrics": {
+    "tr": 0.002454997505992651,
+    "sel": 0.0052498518489301205,
+    "rw": 0.0034355835523456335,
+    "ra": 0.0074026151560246944
+  },
+  "metrics": {
+    "tr": 0.002597925951704383,
+    "sel": 0.005300130695104599,
+    "rw": 0.003552301786839962,
+    "ra": 0.007375997956842184
+  },
+  "history_metrics": null
+}

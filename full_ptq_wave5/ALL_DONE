@@ -1,0 +1,56 @@
+{
+  "V5A_n256_p03_gs16d10": {
+    "stage": "done",
+    "gpu": "0",
+    "ppl": 7.226839065551758,
+    "ood": 3.5548415184020996,
+    "work_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/full_ptq_wave5/V5A_n256_p03_gs16d10/work",
+    "quant_hours": 5.2211,
+    "final_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/eval_models/V5A_n256_p03_gs16d10-v2"
+  },
+  "V5B_n192_p025_gs20d10": {
+    "stage": "done",
+    "gpu": "1",
+    "ppl": 7.289016246795654,
+    "ood": 3.563241481781006,
+    "work_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/full_ptq_wave5/V5B_n192_p025_gs20d10/work",
+    "quant_hours": 5.2899,
+    "final_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/eval_models/V5B_n192_p025_gs20d10-v2"
+  },
+  "V5C_n128_p03_gs16d02": {
+    "stage": "done",
+    "gpu": "2",
+    "ppl": 7.232682228088379,
+    "ood": 3.5366628170013428,
+    "work_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/full_ptq_wave5/V5C_n128_p03_gs16d02/work",
+    "quant_hours": 4.6966,
+    "final_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/eval_models/V5C_n128_p03_gs16d02-v2"
+  },
+  "V5D_n128_p02_gs16d10": {
+    "stage": "done",
+    "gpu": "3",
+    "ppl": 7.249067783355713,
+    "ood": 3.560922145843506,
+    "work_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/full_ptq_wave5/V5D_n128_p02_gs16d10/work",
+    "quant_hours": 4.6841,
+    "final_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/eval_models/V5D_n128_p02_gs16d10-v2"
+  },
+  "V5E_n128_p03_gs16d10_ag15": {
+    "stage": "done",
+    "gpu": "4",
+    "ppl": 7.280381679534912,
+    "ood": 3.5320611000061035,
+    "work_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/full_ptq_wave5/V5E_n128_p03_gs16d10_ag15/work",
+    "quant_hours": 4.8026,
+    "final_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/eval_models/V5E_n128_p03_gs16d10_ag15-v2"
+  },
+  "V5F_n256_p025_bs64_gs16d10": {
+    "stage": "done",
+    "gpu": "5",
+    "ppl": 7.228785991668701,
+    "ood": 3.553395986557007,
+    "work_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/full_ptq_wave5/V5F_n256_p025_bs64_gs16d10/work",
+    "quant_hours": 4.9746,
+    "final_dir": "/data/yuhui/soft/GPTVQ_AQLM_Mix/eval_models/V5F_n256_p025_bs64_gs16d10-v2"
+  }
+}
